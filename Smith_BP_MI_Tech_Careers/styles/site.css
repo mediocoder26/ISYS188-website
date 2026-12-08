@@ -1,0 +1,110 @@
+/* Theme colors and global text. Bootstrap supplies the responsive grid and utilities. */
+:root {
+  --ink: #172b3b;
+  --navy: #13283a;
+  --teal: #08665e;
+  --paper: #f4f7fa;
+  --gold: #ffd279;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+a {
+  color: #075e55;
+  text-underline-offset: 0.16em;
+}
+
+/* The header and footer repeat the same contrasting navigation colors. */
+.site-header,
+.site-footer {
+  background: var(--navy);
+  color: #fff;
+}
+
+.site-footer a {
+  color: var(--gold);
+}
+
+.navbar {
+  --bs-navbar-color: #e0e8ef;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #ffd279;
+}
+
+/* The banner establishes page hierarchy while letting the lead text wrap. */
+.page-banner {
+  color: #fff;
+  background: linear-gradient(115deg, var(--navy), #096052);
+  border-bottom: 5px solid var(--gold);
+}
+
+.page-banner .lead {
+  max-width: 48rem;
+}
+
+/* Cards and panels share a border treatment. Cards can stretch in the grid. */
+.study-card,
+.study-panel,
+.table-wrap {
+  border: 1px solid #c5d3dc;
+  border-radius: 0.75rem;
+  background-color: #fff;
+  box-shadow: 0 0.2rem 0.5rem #152b3b12;
+}
+
+.study-card {
+  border-top: 4px solid var(--teal);
+}
+
+.study-panel {
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+.gallery-image {
+  border: 1px solid #b8c9d4;
+  border-radius: 0.65rem;
+  box-shadow: 0 0.25rem 0.5rem #14273924;
+}
+
+/* Use Bootstrap button variables to keep normal, hover and focus states in sync. */
+.btn-route {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--teal);
+  --bs-btn-border-color: var(--teal);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #064941;
+  --bs-btn-hover-border-color: #064941;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #064941;
+  --bs-btn-active-border-color: #064941;
+}
+
+/* Scroll wide tables inside their own region while keeping columns legible. */
+.table-wrap table {
+  min-width: 48rem;
+}
+
+.table-wrap thead th {
+  background-color: #e4f0ed;
+}
+
+.table-wrap caption {
+  color: var(--ink);
+}
+
+/* The two-color indicator stays visible on light and dark surfaces. */
+:focus-visible {
+  outline: 3px solid #0d4c86;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.skip-link {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #fff;
+}
